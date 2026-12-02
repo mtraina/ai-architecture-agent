@@ -1,2 +1,15 @@
 .env
 settings.json
+
+# Python
+__pycache__/
+*.py[co]
+*.pyd
+*.pyo
+dist/
+build/
+*.egg-info/
+.venv/
+
+# Testing
+.pytest_cache/
